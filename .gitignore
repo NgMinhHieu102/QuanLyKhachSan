@@ -1,0 +1,38 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.log
+
+# Ignore sensitive config files (if any)
+config/database.php
+.env
+
+# Ignore uploaded files (keep structure but not content)
+images/users/*
+!images/users/.gitkeep
+images/rooms/*
+!images/rooms/.gitkeep
+
+# Ignore cache and session files
+cache/
+sessions/
+tmp/
+
+# Ignore vendor directories (if using Composer)
+vendor/
+node_modules/
+
+# Ignore backup files
+*.bak
+*.backup
+*.sql.backup
